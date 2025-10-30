@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- custom css link -->
+    <link rel="stylesheet" href="Price.css">
+</head>
+<body>
+
+<!-- Header section starts -->
+<header class="header">
+
+    <!-- Logo with heart icon -->
+    <a data-aos="zoom-in-left" data-aos-delay="150" href="#" class="logo">
+    <i class="fas fa-heart"></i> EverGreen</a>
+
+    <!-- Navigation bar with page links -->
+    <nav class="navbar">
+       <a data-aos="zoom-in-left" data-aos-delay="300" href="home.html">home</a>
+       <a data-aos="zoom-in-left" data-aos-delay="450" href="about.html">about</a>
+       <a data-aos="zoom-in-left" data-aos-delay="600" href="services.html">service</a>
+       <a data-aos="zoom-in-left" data-aos-delay="750" href="pricing.html">pricing</a>
+    </nav>
+    
+    <!-- Icons for theme toggle and menu -->
+    <div class="icons">
+        <div data-aos="zoom-in-left" data-aos-delay="1350" class="fas fa-moon" id="theme-btn"></div>
+        <div data-aos="zoom-in-left" data-aos-delay="1500" class="fas fa-bars" id="menu"></div>
+    </div>
+
+</header>
+
+<!-- Home section with heading and button -->
+<section class="home" id="home">
+
+    <div class="content" data-aos="fade-down">
+        <h3>Together, we craft moments <br>that time can never fade </h3>
+        <a href="#plan" class="btn-home"> Our Packages</a>
+    </div>
+ 
+</section>
+<!-- Home section ends -->
+
+<!-- Plan section starts -->
+<section class="plan" id="plan">
+
+    <!-- Section heading -->
+    <h1 class="heading">Wedding Packages</h1>
+    
+    <!-- Container for package boxes -->
+    <div class="box-container">
+
+        <!-- Classic package -->
+        <div class="box" data-aos="zoom-in-up" data-aos-delay="300">
+            <h3 class="title">Classic</h3>
+            <h3 class="price">£999<span>+</span></h3>
+            <h3 class="month">per event</h3>
+            <ul>
+                <li><i class="fas fa-check"></i> Consultation</li>
+                <li><i class="fas fa-check"></i> Venue</li>
+                <li><i class="fas fa-check"></i> Coordination</li>
+                <li><i class="fas fa-times"></i> Vendors</li>
+                <li><i class="fas fa-times"></i> Decor</li>
+            </ul>
+            <a href="#" class="btn">Buy now</a>
+        </div>
+    
+        <!-- Elegant package -->
+        <div class="box" data-aos="zoom-in-up" data-aos-delay="150">
+            <h3 class="title">Elegant</h3>
+            <h3 class="price">£1499<span>+</span></h3>
+            <h3 class="month">per event</h3>
+            <ul>
+                <li><i class="fas fa-check"></i> Planning</li>
+                <li><i class="fas fa-check"></i> Vendors</li>
+                <li><i class="fas fa-check"></i> Styling</li>
+                <li><i class="fas fa-check"></i> Decor</li>
+                <li><i class="fas fa-times"></i> Catering</li>
+            </ul>
+           <a href="#" class="btn">Buy now</a>
+        </div>
+    
+        <!-- Premium package -->
+        <div class="box" data-aos="zoom-in-up" data-aos-delay="450">
+            <h3 class="title">Premium</h3>
+            <h3 class="price">£1799<span>+</span></h3>
+            <h3 class="month">per event</h3>
+            <ul>
+                <li><i class="fas fa-check"></i> Planning</li>
+                <li><i class="fas fa-check"></i> Vendors</li>
+                <li><i class="fas fa-check"></i> Styling</li>
+                <li><i class="fas fa-check"></i> Decor</li>
+                <li><i class="fas fa-check"></i> Catering</li>
+            </ul>
+            <a href="#" class="btn">Buy now</a>
+        </div>
+    
+    </div>
+    
+</section>
+<!-- Plan section ends -->
+
+<!-- Contact section starts -->
+<section class="contact" id="contact">
+
+    <!-- Section heading -->
+    <h1 class="heading"> <span>contact</span> us </h1>
+
+    <!-- Contact form -->
+    <form action="#" method="post" data-aos="zoom">
+
+        <!-- Name and Email fields -->
+        <div class="inputBox">
+            <input type="text" placeholder="name" data-aos="fade-up">
+            <input type="email" placeholder="email" data-aos="fade-up">
+        </div>
+
+        <!-- Phone number and date fields -->
+        <div class="inputBox">
+            <input type="number" placeholder="number" data-aos="fade-up">
+            <input type="date" data-aos="fade-up">
+        </div>
+
+        <!-- Address and plan selection -->
+        <div class="inputBox">
+            <input type="text" placeholder="your address" data-aos="fade-up">
+            <select name="plan" data-aos="fade-up">
+               <option value="basic">basic plan</option>
+               <option value="premium">premium plan</option>
+               <option value="ultimate">ultimate plan</option>
+            </select>
+        </div>
+
+        <!-- Message textarea -->
+        <textarea name="message" placeholder="your message" id="message" cols="30" rows="10" data-aos="fade-up"></textarea>
+        
+        <!-- Submit button -->
+        <a href="#" class="btn" id="send-btn">send message</a>
+
+    </form>
+
+</section>
+<!-- Contact section ends -->
+
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
